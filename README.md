@@ -46,8 +46,13 @@ The project explores loan distribution, repayment status, credit risk, and borro
 Loan-Default-Risk-Analysis/
 │
 ├── Data/
-│   ├── README.md
-│   └── loan_data_cleaned.csv
+│   ├── raw/
+│   │   └── loan_data_raw.csv
+│   │
+│   ├── processed/
+│   │   └── loan_data_cleaned.csv
+│   │
+│   └── README.md
 │
 ├── Python/
 │   └── Loan_Default_Analysis.ipynb
@@ -68,9 +73,15 @@ Loan-Default-Risk-Analysis/
 
 ## Dataset Information
 
-The project uses loan-related data to analyze borrower characteristics, loan attributes, and repayment outcomes.
+The analysis is based on the Lending Club loan dataset.
 
-The original raw dataset is hosted separately due to its large file size. Refer to `Data/README.md` for dataset details and access information.
+Dataset Source: Lending Club Loan Data – Kaggle
+
+Raw Dataset: Original dataset downloaded from Kaggle (approximately 1.5 GB).
+
+Processed Dataset: Cleaned dataset used for analysis loan_data_cleaned.csv
+
+The original dataset is not included in this repository due to its large file size. Please refer to the Kaggle source for the original data.
 
 ## Project Objective
 
@@ -80,4 +91,3 @@ To analyze loan performance, understand borrower repayment behavior, identify po
 
 **Hariom Namdev**
 
-Data Analytics | Business Intelligence
